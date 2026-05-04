@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="YMA-Technologie – Fabrication de solutions métalliques robustes, machines industrielles, structures métalliques et équipements sur mesure." />
+  <title>YMA-Tech | Solutions Métalliques Industrielles</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════
+       NAVBAR FIXE
+  ══════════════════════════════════════════ -->
+  <header id="navbar">
+    <div class="nav-inner">
+
+      <!-- LOGO -->
+      <a href="#hero" class="nav-logo" aria-label="YMA-Tech Accueil">
+        <!-- Logo : placez votre fichier dans images/logo.png -->
+        <img src="./images/logo.png" alt="YMA-Tech Logo" class="nav-logo-img">
+        <div class="nav-logo-text">
+          <div class="logo-mark">
+            <span class="logo-y">YMA - </span><span class="logo-y">TECH</span>
+          </div>
+          <span class="logo-sub">/Technologie/</span>
+        </div>
+      </a>
+
+      <!-- HAMBURGER (mobile) -->
+      <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- NAV LINKS -->
+      <nav class="nav-links" id="nav-links" role="navigation" aria-label="Navigation principale">
+        <a href="#home"     class="nav-link" data-section="home">Home</a>
+        <a href="#produits" class="nav-link" data-section="produits">Échantillon de produit</a>
+        <a href="#contact"  class="nav-link" data-section="contact">Contact</a>
+        <a href="#contact"  class="nav-cta">Nous contacter</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ══════════════════════════════════════════
+       HERO — IMAGE PLEIN ÉCRAN
+  ══════════════════════════════════════════ -->
+  <section id="hero" aria-label="Accueil YMA-Tech">
+    <!-- Fond : remplacer l'URL par votre image de fond industrielle -->
+    <div class="hero-bg">
+      <!-- SVG de fond de remplacement (effet métal industriel) – supprimez si vous avez une vraie image -->
+      <div class="hero-bg-pattern"></div>
+    </div>
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <i class="fa-solid fa-gear"></i>
+        Fabrication &amp; Ingénierie Métallique
+      </div>
+      <h1 class="hero-title">
+        <span class="line-reveal">YMA-Tech :</span>
+        <span class="line-reveal delay-1">La puissance du métal</span>
+        <span class="line-reveal delay-2 accent-line">au service de votre réussite</span>
+      </h1>
+      <p class="hero-sub line-reveal delay-3">
+        Machines industrielles · Structures métalliques · Équipements sur mesure
+      </p>
+      <div class="hero-actions line-reveal delay-4">
+        <a href="#contact" class="btn-primary">
+          <i class="fa-solid fa-paper-plane"></i>
+          Nous contacter
+        </a>
+        <a href="#produits" class="btn-outline">
+          <i class="fa-solid fa-eye"></i>
+          Voir nos réalisations
+        </a>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-hint" aria-hidden="true">
+      <span>Défiler</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       SECTION HOME — PRÉSENTATION
+  ══════════════════════════════════════════ -->
+  <section id="home" class="section-home">
+    <div class="container">
+
+      <div class="section-tag reveal">
+        <i class="fa-solid fa-industry"></i> À propos de nous
+      </div>
+
+      <div class="home-grid">
+        <!-- Texte principal -->
+        <div class="home-text reveal">
+          <h2 class="section-title">
+            L'excellence métallique,<br/>
+            <em>forgée avec précision</em>
+          </h2>
+          <p class="home-lead">
+            YMA-Technologie conçoit et fabrique des solutions métalliques robustes, modernes et fiables. Notre expertise couvre les machines industrielles, les structures métalliques, les équipements agricoles et les installations sur mesure.
+          </p>
+          <p class="home-body">
+            Fondée sur des valeurs d'innovation et de rigueur, notre entreprise accompagne clients industriels, agriculteurs et entrepreneurs dans la réalisation de projets d'envergure. Chaque pièce que nous fabriquons est conçue pour durer.
+          </p>
+          <a href="#produits" class="btn-primary mt-btn">
+            <i class="fa-solid fa-arrow-right"></i>
+            Découvrir nos produits
+          </a>
+        </div>
+
+        <!-- Stats / piliers -->
+        <div class="home-stats reveal delay-1">
+          <div class="stat-card">
+            <div class="stat-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+            <div class="stat-info">
+              <span class="stat-num" data-target="500">0</span><span>+</span>
+              <span class="stat-label">Réalisations</span>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <div class="stat-info">
+              <span class="stat-num" data-target="10">0</span><span>+</span>
+              <span class="stat-label">Années d'expérience</span>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon"><i class="fa-solid fa-star"></i></div>
+            <div class="stat-info">
+              <span class="stat-num" data-target="100">0</span><span>%</span>
+              <span class="stat-label">Satisfaction client</span>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon"><i class="fa-solid fa-bolt"></i></div>
+            <div class="stat-info">
+              <span class="stat-num" data-target="24">0</span><span>/7</span>
+              <span class="stat-label">Support technique</span>
+            </div>
+          </div>
+
+          <!-- Piliers -->
+          <div class="pillar reveal delay-2">
+            <i class="fa-solid fa-check-circle"></i>
+            Fabrication sur mesure
+          </div>
+          <div class="pillar reveal delay-3">
+            <i class="fa-solid fa-check-circle"></i>
+            Matériaux haute résistance
+          </div>
+          <div class="pillar reveal delay-4">
+            <i class="fa-solid fa-check-circle"></i>
+            Livraison &amp; installation
+          </div>
+          <div class="pillar reveal delay-5">
+            <i class="fa-solid fa-check-circle"></i>
+            Service après-vente
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       SECTION PRODUITS — ÉCHANTILLONS
+  ══════════════════════════════════════════ -->
+  <section id="produits" class="section-produits">
+    <div class="container">
+
+      <div class="section-tag reveal">
+        <i class="fa-solid fa-cubes"></i> Nos réalisations
+      </div>
+
+      <h2 class="section-title centered reveal">Échantillon de produits</h2>
+
+      <p class="products-disclaimer reveal">
+        <i class="fa-solid fa-circle-info"></i>
+        Ces produits sont uniquement des échantillons de nos réalisations.
+        Contactez-nous pour un devis personnalisé.
+      </p>
+
+      <div class="products-grid">
+
+        <!-- CARTE 1 — Broyeur -->
+        <article class="product-card reveal" tabindex="0">
+          <div class="card-image-wrap">
+            <!-- Remplacez src par le chemin réel : images/broyeur.jpg -->
+            <div class="card-img-placeholder" data-icon="⚙️">
+              <img src="images/broyeur.img" alt="Broyeur industriel YMA-Tech"
+                   onerror="this.style.display='none'; this.parentElement.querySelector('.placeholder-inner').style.display='flex'">
+              <div class="placeholder-inner" style="display:none">
+                <span class="placeholder-icon">⚙️</span>
+              </div>
+            </div>
+            <div class="card-overlay">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-category">Machine industrielle</div>
+            <h3 class="card-title">Broyeur</h3>
+            <p class="card-desc">Broyeur métallique haute résistance, conçu pour le traitement industriel de matières solides.</p>
+          </div>
+        </article>
+
+        <!-- CARTE 2 — Machine de décorticage -->
+        <article class="product-card reveal delay-1" tabindex="0">
+          <div class="card-image-wrap">
+            <div class="card-img-placeholder" data-icon="🔩">
+              <img src="images/decortiquer.img" alt="Machine de décorticage YMA-Tech"
+                   onerror="this.style.display='none'; this.parentElement.querySelector('.placeholder-inner').style.display='flex'">
+              <div class="placeholder-inner" style="display:none">
+                <span class="placeholder-icon">🔩</span>
+              </div>
+            </div>
+            <div class="card-overlay">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-category">Équipement agricole</div>
+            <h3 class="card-title">Machine de décorticage</h3>
+            <p class="card-desc">Machine de décorticage robuste, adaptée au traitement de céréales et produits agricoles.</p>
+          </div>
+        </article>
+
+        <!-- CARTE 3 — Porte métallique -->
+        <article class="product-card reveal delay-2" tabindex="0">
+          <div class="card-image-wrap">
+            <div class="card-img-placeholder" data-icon="🚪">
+              <img src="images/porte.img" alt="Porte métallique YMA-Tech"
+                   onerror="this.style.display='none'; this.parentElement.querySelector('.placeholder-inner').style.display='flex'">
+              <div class="placeholder-inner" style="display:none">
+                <span class="placeholder-icon">🚪</span>
+              </div>
+            </div>
+            <div class="card-overlay">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-category">Structure métallique</div>
+            <h3 class="card-title">Porte métallique</h3>
+            <p class="card-desc">Portes métalliques sur mesure, alliant sécurité, esthétique et durabilité pour tout usage.</p>
+          </div>
+        </article>
+
+        <!-- CARTE 4 — Savonnerie -->
+        <article class="product-card reveal delay-3" tabindex="0">
+          <div class="card-image-wrap">
+            <div class="card-img-placeholder" data-icon="🏭">
+              <div class="placeholder-inner" style="display:flex">
+                <span class="placeholder-icon">🏭</span>
+              </div>
+            </div>
+            <div class="card-overlay">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-category">Installation industrielle</div>
+            <h3 class="card-title">Savonnerie</h3>
+            <p class="card-desc">Ligne de production savonnerie entièrement métallique, conçue pour une capacité industrielle optimale.</p>
+          </div>
+        </article>
+
+        <!-- CARTE 5 — Autres équipements -->
+        <article class="product-card reveal delay-4" tabindex="0">
+          <div class="card-image-wrap">
+            <div class="card-img-placeholder" data-icon="🔧">
+              <div class="placeholder-inner" style="display:flex">
+                <span class="placeholder-icon">🔧</span>
+              </div>
+            </div>
+            <div class="card-overlay">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-category">Sur mesure</div>
+            <h3 class="card-title">Autres équipements métalliques</h3>
+            <p class="card-desc">Structures, châssis, équipements divers — nous fabriquons tout selon vos plans et spécifications.</p>
+          </div>
+        </article>
+
+      </div><!-- /products-grid -->
+
+      <!-- CTA bas de section -->
+      <div class="products-cta reveal">
+        <p>Vous avez un projet spécifique ?</p>
+        <a href="#contact" class="btn-primary">
+          <i class="fa-solid fa-file-invoice"></i>
+          Demander un devis
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       SECTION CONTACT
+  ══════════════════════════════════════════ -->
+  <section id="contact" class="section-contact">
+    <div class="container">
+
+      <div class="section-tag reveal" style="--tag-color:#ffffff44">
+        <i class="fa-solid fa-headset"></i> Contactez-nous
+      </div>
+
+      <h2 class="section-title centered white reveal">Parlons de votre projet</h2>
+      <p class="contact-intro reveal">
+        Notre équipe est disponible pour répondre à toutes vos questions<br/>
+        et vous accompagner dans la réalisation de votre projet.
+      </p>
+
+      <div class="contact-grid">
+
+        <!-- WhatsApp -->
+        <!-- Remplacer ici le lien WhatsApp (format : https://wa.me/NUMERO_INTERNATIONAL) -->
+        <a href="https://wa.me/+261381859446" class="contact-card reveal" target="_blank" rel="noopener noreferrer">
+          <div class="contact-icon whatsapp">
+            <i class="fa-brands fa-whatsapp"></i>
+          </div>
+          <div class="contact-info">
+            <span class="contact-label">WhatsApp</span>
+            <!-- Remplacer ici le numéro WhatsApp affiché -->
+            <span class="contact-value">+261381859446</span>
+          </div>
+          <i class="fa-solid fa-arrow-right contact-arrow"></i>
+        </a>
+
+        <!-- Facebook -->
+        <!-- Remplacer ici le lien Facebook (format : https://facebook.com/VOTRE_PAGE) -->
+        <a href="https://www.facebook.com/profile.php?id=61556131177706&sk=reels_tab" class="contact-card reveal delay-1" target="_blank" rel="noopener noreferrer">
+          <div class="contact-icon facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+          </div>
+          <div class="contact-info">
+            <span class="contact-label">Facebook</span>
+            <!-- Remplacer ici le nom de la page Facebook -->
+            <span class="contact-value">YMA-Technologie</span>
+          </div>
+          <i class="fa-solid fa-arrow-right contact-arrow"></i>
+        </a>
+
+        <!-- Téléphone -->
+        <!-- Remplacer ici le numéro de téléphone -->
+        <a href="tel:+261381859446" class="contact-card reveal delay-2">
+          <div class="contact-icon phone">
+            <i class="fa-solid fa-phone"></i>
+          </div>
+          <div class="contact-info">
+            <span class="contact-label">Téléphone</span>
+            <!-- Remplacer ici le numéro de téléphone affiché -->
+            <span class="contact-value">+261381859446</span>
+          </div>
+          <i class="fa-solid fa-arrow-right contact-arrow"></i>
+        </a>
+
+        <!-- Adresse -->
+        <!-- Remplacer ici l'adresse physique de l'entreprise -->
+         <!-- <a href="mailto:contact.ymatech22@gmail.com">
+          <div class="contact-card reveal delay-3">
+          <div class="contact-icon address">
+            <i class="fa-solid fa-location-dot"></i>
+          </div>
+          <div class="contact-info">
+            <span class="contact-label">Adresse Mail</span> -->
+            <!-- Remplacer ici l'adresse complète -->
+            <!-- <span class="contact-value">contact.ymatech22@gmail.com</span>
+          </div>
+        </div>
+      </a> -->
+        <a href="mailto:contact.ymatech22@gmail.com">
+  <div class="contact-card reveal delay-3">
+    <div class="contact-icon address">
+      <i class="fa-solid fa-envelope"></i>
+    </div>
+    <div class="contact-info">
+      <span class="contact-label">Adresse Mail</span>
+      <span class="contact-value">contact.ymatech22@gmail.com</span>
+    </div>
+  </div>
+</a>
+        <!-- GPS -->
+        <!-- Remplacer ici les coordonnées GPS (format lien Google Maps) -->
+        <a href="https://maps.app.goo.gl/pD8K2DodXMUUW1gs5" class="contact-card reveal delay-4" target="_blank" rel="noopener noreferrer">
+          <div class="contact-icon gps">
+            <i class="fa-solid fa-map-location-dot"></i>
+          </div>
+          <div class="contact-info">
+            <span class="contact-label">Coordonnées GPS</span>
+            <!-- Remplacer ici les coordonnées GPS affichées -->
+            <span class="contact-value"></span>
+          </div>
+          <i class="fa-solid fa-arrow-right contact-arrow"></i>
+        </a>
+
+      </div><!-- /contact-grid -->
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════ -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+          <div class="logo-mark footer-logo">
+            <span class="logo-y">YMA</span><span class="logo-t">TECH</span>
+          </div>
+          <p>YMA-Technologie conçoit et fabrique des solutions métalliques robustes et durables pour l'industrie, l'agriculture et le bâtiment.</p>
+          <div class="footer-socials">
+            <!-- Remplacer ici le lien WhatsApp -->
+            <a href="https://wa.me/0381859446" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i></a>
+            <!-- Remplacer ici le lien Facebook -->
+            <a href="https://www.facebook.com/profile.php?id=61556131177706&sk=reels_tab" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f"></i></a>
+            <!-- Remplacer ici le numéro -->
+            <a href="tel:+261381859446" aria-label="Téléphone"><i class="fa-solid fa-phone"></i></a>
+          </div>
+        </div>
+
+        <!-- Navigation -->
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#home">Accueil</a></li>
+            <li><a href="#produits">Nos produits</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Services -->
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#produits">Machines industrielles</a></li>
+            <li><a href="#produits">Structures métalliques</a></li>
+            <li><a href="#produits">Équipements agricoles</a></li>
+            <li><a href="#produits">Installations sur mesure</a></li>
+          </ul>
+        </div>
+
+      </div><!-- /footer-grid -->
+
+      <div class="footer-bottom">
+        <div class="footer-bottom-left">
+          <p>&copy; <span id="year"></span> YMA-Technologie. Tous droits réservés.</p>
+        </div>
+
+        <!-- Crédit développeur -->
+        <div class="footer-dev">
+          <span class="footer-dev-label">
+            <i class="fa-solid fa-code"></i> Développé par
+          </span>
+          <!-- Remplacer ici le lien du portfolio du développeur -->
+          <a href="https://portfolio-nyaro.netlify.app/" class="footer-dev-name" target="_blank" rel="noopener noreferrer">
+            Ny Aro Fifaliana
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+        </div>
+
+        <div class="footer-bottom-right">
+          <p>Conçu avec <i class="fa-solid fa-heart"></i> pour l'industrie métallique</p>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ══════════════════════════════════════════
+       BOUTON RETOUR EN HAUT
+  ══════════════════════════════════════════ -->
+  <button id="back-to-top" aria-label="Retour en haut de page" title="Retour en haut">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
