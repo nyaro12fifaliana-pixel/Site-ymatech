@@ -30,7 +30,7 @@ images/
 
 👨‍💻 Auteur
 - Nom : RABESON Ny Aro Fifaliana Judicaël  
-- Email : nyarofifaliana12@gmail.com  
+- Email : nyaro12fifaliana@gmail.com  
 - GitHub : nyaro12fifaliana-pixel
 - portfolio : https://portfolio-nyaro.netlify.app
 
